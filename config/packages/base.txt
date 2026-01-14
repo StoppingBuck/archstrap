@@ -1,0 +1,52 @@
+# Base system utilities
+# Essential packages for a functional Arch system
+
+# Core tools
+git
+neovim
+htop
+wget
+curl
+zsh
+tmux
+
+# System utilities
+ripgrep
+fd
+bat
+fzf
+exa
+sd
+procs
+bottom
+
+# Audio stack (PipeWire)
+pipewire
+pipewire-alsa
+pipewire-pulse
+pipewire-jack
+wireplumber
+
+# Fonts
+ttf-dejavu
+ttf-liberation
+noto-fonts
+noto-fonts-emoji
+noto-fonts-cjk
+ttf-jetbrains-mono
+ttf-hack
+ttf-font-awesome
+
+# Compression tools
+unzip
+zip
+p7zip
+unrar
+
+# Network tools
+openssh
+rsync
+
+# System monitoring
+btop
+bandwidth

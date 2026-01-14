@@ -1,0 +1,71 @@
+# Development tools
+# Programming languages and build tools for development in VSCode
+
+# ============================================================================
+# Build Essentials
+# ============================================================================
+base-devel
+cmake
+ninja
+meson
+
+# ============================================================================
+# Version Control
+# ============================================================================
+git
+git-lfs
+
+# ============================================================================
+# Programming Languages
+# ============================================================================
+
+# Rust
+rust
+rust-analyzer
+rustup
+cargo
+
+# C/C++
+gcc
+clang
+lldb
+gdb
+
+# Java
+jdk-openjdk
+jre-openjdk
+maven
+gradle
+
+# Python
+python
+python-pip
+python-pipenv
+python-virtualenv
+python-poetry
+ipython
+python-black
+python-pylint
+ruff
+
+# Go
+go
+
+# Bash (shell checking)
+shellcheck
+shfmt
+
+# ============================================================================
+# Development Tools
+# ============================================================================
+docker
+docker-compose
+
+# Code formatters and linters
+prettier
+
+# ============================================================================
+# Database Tools
+# ============================================================================
+postgresql
+mariadb

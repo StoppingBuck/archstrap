@@ -1,0 +1,77 @@
+# Desktop environment and GUI applications
+
+# ============================================================================
+# Display Manager
+# ============================================================================
+sddm
+
+# ============================================================================
+# KDE Plasma Desktop (PRIMARY)
+# ============================================================================
+plasma-meta
+kde-applications-meta
+konsole
+dolphin
+kate
+gwenview
+okular
+spectacle
+ark
+kcalc
+partitionmanager
+kwalletmanager
+kde-gtk-config
+plasma-wayland-session
+
+# KDE Additional Utilities
+kdeconnect
+kdenlive
+
+# ============================================================================
+# Hyprland (SECONDARY - for experimentation)
+# ============================================================================
+hyprland
+xdg-desktop-portal-hyprland
+waybar
+dunst
+wofi
+kitty
+alacritty
+swaybg
+swaylock
+swayidle
+grim
+slurp
+wl-clipboard
+polkit-kde-agent
+qt5-wayland
+qt6-wayland
+
+# ============================================================================
+# Graphics and Display
+# ============================================================================
+mesa
+vulkan-tools
+vulkan-icd-loader
+
+# ============================================================================
+# File Management
+# ============================================================================
+thunar
+thunar-archive-plugin
+thunar-volman
+gvfs
+gvfs-mtp
+ntfs-3g
+exfat-utils
+
+# ============================================================================
+# Multimedia
+# ============================================================================
+vlc
+mpv
+
+# ============================================================================
+# Terminal Tools
+# ============================================================================
+zellij
